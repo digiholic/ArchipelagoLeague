@@ -1,8 +1,6 @@
 const games_list = [
     "Celeste (Open world)",
-    "Minecraft (Fabric)",
     "Factorio",
-    "Paper Mario 64",
     "Hades",
     "Donkey Kong 64",
     "Hollow Knight",
@@ -13,9 +11,7 @@ const games_list = [
 
 const tags_list = {
     "Celeste (Open world)": [],
-    "Minecraft (Fabric)": [],
     "Factorio": [],
-    "Paper Mario 64": [],
     "Hades": [],
     "Donkey Kong 64": [],
     "Hollow Knight": [],
@@ -117,9 +113,9 @@ const tags_list_extended = {
 }
 
 const recents = [
-    "Minecraft (Fabric)",
-    "Paper Mario 64",
-    "Ship of Harkinian"
+    "Ship of Harkinian",
+    "Hollow Knight",
+    "Celeste (Open world)"
 ]
 
 const updated_weights = function(games, tags, current_chosen) {
