@@ -3,6 +3,7 @@ const games_list = [
     "Factorio",
     "Hades",
     "Donkey Kong 64",
+    "Paper Mario 64",
     "Hollow Knight",
     "Pokemon Emerald",
     "Ship of Harkinian",
@@ -115,6 +116,7 @@ const tags_list_extended = {
 const recents = [
     "Ship of Harkinian",
     "Hollow Knight",
+    "Paper Mario 64",
     "Celeste (Open world)"
 ]
 
