@@ -7,7 +7,18 @@ const games_list = [
     "Hollow Knight",
     "Pokemon Emerald",
     "Ship of Harkinian",
-    "Super Mario 64"
+    "Super Mario 64",
+	"A Link to the Past",
+	"DOOM 1993",
+	"Goldeneye 007",
+	"Kingdom Hearts 2",
+	"Lego Star Wars: The Complete Saga",
+	"Roller Coaster Tycoon 2",
+	"Resident Evil 2 (Remake)",
+	"Satisfactory",
+	"Starcraft II",
+	"Super Metroid",
+	"TUNIC"
 ];
 
 const tags_list = {
@@ -114,10 +125,7 @@ const tags_list_extended = {
 }
 
 const recents = [
-    "Ship of Harkinian",
-    "Hollow Knight",
-    "Paper Mario 64",
-    "Celeste (Open world)"
+    
 ]
 
 const updated_weights = function(games, tags, current_chosen) {
